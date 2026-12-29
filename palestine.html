@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Palestine | Amir Gammar</title>
+  <link rel="icon" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- En-tête et menu : les mêmes sur toutes les pages, expliqués dans index.html -->
+  <header>
+    <a class="logo" href="index.html">Amir Gammar <small>Génie informatique, IIT</small></a>
+    <button class="button menu-button" onclick="toggleMenu()">Menu</button>
+
+    <nav class="menu">
+      <a href="index.html">Accueil</a>
+      <a href="education.html">Formation</a>
+      <a href="skills.html">Compétences</a>
+      <a href="experience.html">Expérience</a>
+      <a href="events.html">Événements</a>
+      <a href="courses.html">Cours et projets</a>
+      <a href="interests.html">Centres d’intérêt</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="iit-testimonial.html">Témoignage IIT</a>
+      <a href="contact.html">Contact</a>
+      <a class="active" href="palestine.html">Palestine</a>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/amir-gammar-4281093a5/" target="_blank"><img src="assets/images/icones/linkedin.svg" alt=""> LinkedIn</a>
+        <a href="https://github.com/IBenK28" target="_blank"><img src="assets/images/icones/github.svg" alt=""> GitHub</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contenu de la page -->
+  <main>
+    <section class="palestine split">
+      <!-- Les textes. hidden : caché au début. palestine.js affiche un seul texte à la fois -->
+      <!-- article : un contenu complet, ici un texte. h3 : sous-titre -->
+      <div class="texts">
+        <h1>Palestine</h1>
+
+        <article id="help">
+          <p>Passez la souris sur la carte, ou touchez-la, pour lire l’histoire de la Palestine.</p>
+          <p>Cliquez sur une ville pour découvrir l’origine de son nom et ce qui la rend connue.</p>
+        </article>
+
+        <article id="history" hidden>
+          <p>
+            La Palestine se trouve entre la mer Méditerranée et le Jourdain. En arabe, on dit Filastin.
+            Son nom vient des Philistins, un peuple de la côte. L’historien grec Hérodote l’écrit déjà
+            au Ve siècle av. J.-C.
+          </p>
+          <h2>L’occupation</h2>
+          <!-- ul : liste. li : un élément de la liste -->
+          <ul class="dates">
+            <li>
+              <strong>1917</strong>
+              <p>
+                L’armée britannique prend la Palestine à l’Empire ottoman. Le Royaume-Uni l’administre
+                jusqu’en 1948, sous mandat de la Société des Nations.
+              </p>
+            </li>
+            <li>
+              <strong>1948</strong>
+              <p>
+                Israël est créé. C’est la Nakba, « la catastrophe » : plus de la moitié de la population
+                arabe palestinienne fuit ou est expulsée. Israël contrôle 77 % du territoire.
+              </p>
+            </li>
+            <li>
+              <strong>1967</strong>
+              <p>Israël occupe le reste : la Cisjordanie, Jérusalem-Est et la bande de Gaza.</p>
+            </li>
+            <li>
+              <strong>2024</strong>
+              <p>La Cour internationale de Justice juge cette occupation illégale. Elle continue aujourd’hui.</p>
+            </li>
+          </ul>
+        </article>
+
+        <article id="acre" hidden>
+          <h2>Acre</h2>
+          <p class="arabic">عكا</p>
+          <p>Prise en 1948, aujourd’hui en Israël</p>
+          <h3>D’où vient son nom</h3>
+          <p>L’origine est inconnue. Le nom apparaît déjà dans des textes égyptiens vers 1800 av. J.-C. Les Grecs le rapprochaient d’un mot qui veut dire « guérison ».</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Ses remparts, la mosquée Al-Jazzar et la cité des croisés. La vieille ville est au patrimoine mondial de l’UNESCO depuis 2001.</p>
+        </article>
+
+        <article id="beersheba" hidden>
+          <h2>Beersheba</h2>
+          <p class="arabic">بئر السبع</p>
+          <p>Prise en 1948, aujourd’hui en Israël</p>
+          <h3>D’où vient son nom</h3>
+          <p>Le nom veut dire « le puits des sept » ou « le puits du serment ». Dans la Bible, Abraham y donne sept brebis pour sceller un accord.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>La porte du désert du Néguev. Les Ottomans y ont construit la ville moderne en 1900.</p>
+        </article>
+
+        <article id="bethleem" hidden>
+          <h2>Bethléem</h2>
+          <p class="arabic">بيت لحم</p>
+          <p>Cisjordanie, occupée depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>En arabe, Beit Lahm veut dire « maison de la viande ». En hébreu, Beit Lehem veut dire « maison du pain ». Une autre hypothèse y voit le nom du dieu Lahmu.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>L’église de la Nativité, où Jésus serait né, au patrimoine mondial de l’UNESCO depuis 2012. Aussi ses objets en bois d’olivier et en nacre.</p>
+        </article>
+
+        <article id="deir" hidden>
+          <h2>Deir al-Balah</h2>
+          <p class="arabic">دير البلح</p>
+          <p>Bande de Gaza, occupée depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>Le nom veut dire « le monastère des dattiers ». Il réunit un ancien monastère, lié à saint Hilarion, et la palmeraie à l’ouest de la ville.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Ses dattes, ses agrumes et sa pêche.</p>
+        </article>
+
+        <article id="gaza" hidden>
+          <h2>Gaza</h2>
+          <p class="arabic">غزة</p>
+          <p>Bande de Gaza, occupée depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>L’origine est incertaine. L’explication courante, « la forte », est jugée peu probable. On l’appelle aussi Gaza de Hachim, du nom de l’arrière-grand-père du prophète Mohammed.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Son port, sa Grande Mosquée et l’église Saint-Porphyre. Habitée depuis plus de 3 000 ans, elle est en grande partie détruite par la guerre commencée en 2023.</p>
+        </article>
+
+        <article id="haifa" hidden>
+          <h2>Haïfa</h2>
+          <p class="arabic">حيفا</p>
+          <p>Prise en 1948, aujourd’hui en Israël</p>
+          <h3>D’où vient son nom</h3>
+          <p>L’origine est incertaine. Le nom peut venir d’un mot hébreu qui veut dire « couvrir », car le mont Carmel protège la ville, ou d’une expression qui veut dire « beau rivage ».</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Son grand port, le mont Carmel et les jardins bahaïs, au patrimoine mondial de l’UNESCO depuis 2008.</p>
+        </article>
+
+        <article id="hebron" hidden>
+          <h2>Hébron</h2>
+          <p class="arabic">الخليل</p>
+          <p>Cisjordanie, occupée depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>Le nom arabe, Al-Khalil, veut dire « l’ami » : c’est Abraham, l’ami de Dieu. Hébron vient d’une racine hébraïque de sens proche, « unir ».</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>La mosquée d’Ibrahim, ou tombeau des Patriarches, le verre soufflé, la poterie et le raisin. Sa vieille ville est au patrimoine mondial de l’UNESCO depuis 2017.</p>
+        </article>
+
+        <article id="jaffa" hidden>
+          <h2>Jaffa</h2>
+          <p class="arabic">يافا</p>
+          <p>Prise en 1948, aujourd’hui en Israël</p>
+          <h3>D’où vient son nom</h3>
+          <p>Le nom veut sans doute dire « la belle ». Les Égyptiens écrivaient déjà Yapu. Une légende le relie aussi à Japhet, fils de Noé.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Ses oranges, son port antique et ses journaux palestiniens, comme Falastin. En 1948, la plupart des habitants arabes ont fui ou ont été expulsés.</p>
+        </article>
+
+        <article id="jenine" hidden>
+          <h2>Jénine</h2>
+          <p class="arabic">جنين</p>
+          <p>Cisjordanie, occupée depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>Le nom garde celui de l’ancienne Ein Ganim, « la source des jardins », sans doute à cause des nombreuses sources de la région.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Ses terres agricoles, la mosquée Fatima Khatoun, construite en 1566, et le Théâtre de la Liberté.</p>
+        </article>
+
+        <article id="jericho" hidden>
+          <h2>Jéricho</h2>
+          <p class="arabic">أريحا</p>
+          <p>Cisjordanie, occupée depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>Le nom vient sans doute d’un mot cananéen qui veut dire « parfumé ». Une autre hypothèse est le mot « lune » ou le dieu lunaire Yarikh.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>L’une des plus anciennes villes du monde. Le site de Tell es-Sultan, habité depuis environ 9000 av. J.-C., est au patrimoine mondial de l’UNESCO depuis 2023.</p>
+        </article>
+
+        <article id="jerusalem" hidden>
+          <h2>Jérusalem</h2>
+          <p class="arabic">القدس</p>
+          <p>Ouest pris en 1948, Est occupé depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>Le nom arabe, Al-Qods, veut dire « la sainte ». Jérusalem vient d’un nom très ancien, écrit Urusalim au XIVe siècle av. J.-C. On le traduit souvent par « ville de la paix », mais ce sens est discuté.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>La mosquée Al-Aqsa, le dôme du Rocher, l’église du Saint-Sépulcre et le mur des Lamentations. La ville est sainte pour l’islam, le christianisme et le judaïsme.</p>
+        </article>
+
+        <article id="khan" hidden>
+          <h2>Khan Younès</h2>
+          <p class="arabic">خان يونس</p>
+          <p>Bande de Gaza, occupée depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>Un khan est une auberge pour les caravanes. L’émir Younès al-Nawruzi a fait construire celui-ci en 1387, et la ville a grandi autour.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Le château Barquq, reste de cette auberge, très abîmé par la guerre, et son marché bédouin.</p>
+        </article>
+
+        <article id="lydda" hidden>
+          <h2>Lydda</h2>
+          <p class="arabic">اللد</p>
+          <p>Prise en 1948, aujourd’hui en Israël</p>
+          <h3>D’où vient son nom</h3>
+          <p>Le nom est très ancien : Lod en hébreu, Lydda en grec et Al-Lydd en arabe. Son sens n’est pas établi.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>L’église Saint-Georges et une grande mosaïque romaine trouvée en 1996. En juillet 1948, la plupart des habitants arabes ont été expulsés.</p>
+        </article>
+
+        <article id="naplouse" hidden>
+          <h2>Naplouse</h2>
+          <p class="arabic">نابلس</p>
+          <p>Cisjordanie, occupée depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>Le nom vient du grec Neapolis, « ville nouvelle ». Les Romains y ont fondé Flavia Neapolis en 72 apr. J.-C.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Le savon à l’huile d’olive, au patrimoine immatériel de l’UNESCO depuis 2024, le knafeh et sa vieille ville.</p>
+        </article>
+
+        <article id="nazareth" hidden>
+          <h2>Nazareth</h2>
+          <p class="arabic">الناصرة</p>
+          <p>Prise en 1948, aujourd’hui en Israël</p>
+          <h3>D’où vient son nom</h3>
+          <p>L’origine est discutée. Une explication fréquente est le mot hébreu netser, « jeune pousse ».</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>La ville où Jésus a grandi, selon les Évangiles, et la basilique de l’Annonciation. C’est la plus grande ville arabe d’Israël.</p>
+        </article>
+
+        <article id="qalqilya" hidden>
+          <h2>Qalqilya</h2>
+          <p class="arabic">قلقيلية</p>
+          <p>Cisjordanie, occupée depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>L’origine est incertaine. Selon les auteurs, le nom vient d’un mot cananéen pour « collines rondes », d’une variété de grenade ou du bruit de l’eau. Les Romains disaient Calecailes.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Ses agrumes et ses goyaves. La ville est entourée par le mur de séparation israélien.</p>
+        </article>
+
+        <article id="rafah" hidden>
+          <h2>Rafah</h2>
+          <p class="arabic">رفح</p>
+          <p>Bande de Gaza, occupée depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>Le nom existe depuis l’Antiquité : les Grecs et les Romains disaient Raphia. Son sens n’est pas établi.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Son point de passage, le seul entre la bande de Gaza et l’Égypte, et la bataille de Raphia, en 217 av. J.-C.</p>
+        </article>
+
+        <article id="ramallah" hidden>
+          <h2>Ramallah</h2>
+          <p class="arabic">رام الله</p>
+          <p>Cisjordanie, occupée depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>Ram veut dire « hauteur » et Allah « Dieu » : la hauteur de Dieu.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Le siège de l’Autorité palestinienne, le tombeau de Yasser Arafat et ses entreprises de technologie.</p>
+        </article>
+
+        <article id="safed" hidden>
+          <h2>Safed</h2>
+          <p class="arabic">صفد</p>
+          <p>Prise en 1948, aujourd’hui en Israël</p>
+          <h3>D’où vient son nom</h3>
+          <p>L’origine est incertaine. Le nom est souvent rapproché d’un mot hébreu qui veut dire « observer », car la ville est en hauteur.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>La Kabbale, la mystique juive, qui s’y est développée au XVIe siècle, et son quartier des artistes. En 1948, ses habitants, surtout arabes, ont fui ou ont été expulsés.</p>
+        </article>
+
+        <article id="tiberiade" hidden>
+          <h2>Tibériade</h2>
+          <p class="arabic">طبريا</p>
+          <p>Prise en 1948, aujourd’hui en Israël</p>
+          <h3>D’où vient son nom</h3>
+          <p>La ville porte le nom de l’empereur romain Tibère. Hérode Antipas l’a fondée vers l’an 20.</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Son lac et ses sources d’eau chaude. Une grande partie du Talmud de Jérusalem y a été rédigée.</p>
+        </article>
+
+        <article id="tulkarem" hidden>
+          <h2>Tulkarem</h2>
+          <p class="arabic">طولكرم</p>
+          <p>Cisjordanie, occupée depuis 1967</p>
+          <h3>D’où vient son nom</h3>
+          <p>Le nom vient de l’araméen Tur Karma, « la montagne des vignes ». Sa forme arabe se comprend comme « la longueur de la vigne ».</p>
+          <h3>Ce qui la rend connue</h3>
+          <p>Sa broderie traditionnelle, le musakhan, un plat de poulet au sumac, et l’université Kadoorie, ouverte en 1930 comme école d’agriculture.</p>
+        </article>
+      </div>
+
+      <!-- figure : image avec une légende. figcaption : la légende -->
+      <figure>
+        <!-- svg : dessin fait avec du code. viewBox : la taille du dessin -->
+        <svg viewBox="0 0 604 904">
+          <!-- polygon : une forme. points : les coordonnées x,y de chaque coin -->
+          <!-- onmouseover : la souris passe dessus. onclick : le visiteur clique -->
+          <a href="#history" onmouseover="showHistory()" onclick="show('history')">
+            <polygon class="land" points="172,479 188,464 192,457 201,450 205,443 219,428 226,418 252,375 272,333 278,313 278,308 281,306 296,258 316,157 318,136 319,132 322,130 328,133 333,133 340,126 343,115 343,113 341,111 343,94 346,83 346,78 348,74 364,75 368,72 373,73 383,71 387,73 392,81 395,81 415,74 421,74 427,60 429,43 435,30 437,30 442,36 445,39 451,37 456,38 458,60 452,76 451,82 448,82 442,90 448,98 447,111 445,115 452,125 452,145 451,150 444,160 446,167 437,176 439,180 438,183 440,194 437,198 437,203 441,209 437,213 439,217 435,225 436,227 434,229 438,237 436,239 436,247 438,250 437,257 439,264 437,267 439,269 436,282 437,286 434,288 435,291 432,297 433,302 431,305 429,309 430,319 434,335 430,340 434,358 432,363 436,375 430,382 421,404 418,420 416,458 409,474 410,481 405,491 408,503 413,514 414,520 413,526 404,544 403,558 400,562 393,570 390,575 389,590 382,600 379,614 368,637 355,680 355,685 359,695 355,706 352,722 352,729 356,742 356,750 353,757 344,770 338,795 337,814 328,839 326,857 321,867 318,881 310,894 305,894 300,881 298,876 299,860 294,837 277,791 276,775 250,699 236,684 237,668 231,657 231,647 227,629 197,551 177,487"/>
+          </a>
+
+          <!-- Les lacs : Tibériade, puis la mer Morte en deux parties -->
+          <polygon class="lake" points="452,125 451,141 452,146 451,146 451,150 444,158 440,158 438,149 435,146 428,135 430,128 436,121 443,117 447,118 450,121"/>
+          <polygon class="lake" points="436,375 442,378 442,383 436,427 439,443 434,469 434,474 427,480 426,480 425,477 427,466 423,466 414,476 408,475 407,471 404,450 406,442 404,433 408,421 407,410 420,383 426,377"/>
+          <polygon class="lake" points="420,502 430,507 431,511 426,518 428,525 420,530 409,528 406,527 403,517 398,510 397,502 400,496 406,497 410,492"/>
+
+          <!-- Les frontières en pointillés : Cisjordanie, puis bande de Gaza -->
+          <polygon class="border" points="325,329 327,327 327,319 329,317 325,301 325,294 320,279 320,276 329,266 330,261 326,258 327,248 328,245 332,243 336,223 340,216 357,206 365,198 368,198 380,205 398,205 404,209 407,227 437,234 438,238 437,236 435,238 438,250 437,257 439,264 437,268 439,268 436,282 437,286 434,288 435,291 432,297 434,302 431,305 429,309 430,319 434,334 430,340 435,358 432,363 437,375 430,382 421,404 418,420 417,438 404,439 392,445 371,463 360,467 336,467 314,471 308,470 304,467 302,459 313,437 315,417 319,410 323,406 339,395 352,383 357,382 363,386 368,385 374,388 379,379 377,374 379,370 377,365 379,361 377,360 378,359 376,357 373,358 371,349 368,350 370,363 363,362 364,365 350,362 343,355 339,355 330,361 323,360 327,355 334,353 335,343 334,339 329,337 329,334"/>
+          <polygon class="border" points="227,417 241,427 205,460 200,468 201,484 181,502 177,487 172,478 188,464 192,457 201,450 205,443 219,428"/>
+
+          <!-- Les villes. polyline : le trait. circle : le point. text : le nom -->
+          <a class="city" href="#acre" onclick="show('acre')">
+            <polyline points="343,110 317,84 140,84"/>
+            <circle cx="343" cy="110" r="5"/>
+            <text x="134" y="91" text-anchor="end">Acre</text>
+          </a>
+          <a class="city" href="#haifa" onclick="show('haifa')">
+            <polyline points="328,136 316,124 140,124"/>
+            <circle cx="328" cy="136" r="5"/>
+            <text x="134" y="131" text-anchor="end">Haïfa</text>
+          </a>
+          <a class="city" href="#tulkarem" onclick="show('tulkarem')">
+            <polyline points="333,251 302,220 140,220"/>
+            <circle cx="333" cy="251" r="5"/>
+            <text x="134" y="227" text-anchor="end">Tulkarem</text>
+          </a>
+          <a class="city" href="#qalqilya" onclick="show('qalqilya')">
+            <polyline points="322,278 304,260 140,260"/>
+            <circle cx="322" cy="278" r="5"/>
+            <text x="134" y="267" text-anchor="end">Qalqilya</text>
+          </a>
+          <a class="city" href="#jaffa" onclick="show('jaffa')">
+            <polyline points="279,310 269,300 140,300"/>
+            <circle cx="279" cy="310" r="5"/>
+            <text x="134" y="307" text-anchor="end">Jaffa</text>
+          </a>
+          <a class="city" href="#lydda" onclick="show('lydda')">
+            <polyline points="306,334 300,340 140,340"/>
+            <circle cx="306" cy="334" r="5"/>
+            <text x="134" y="347" text-anchor="end">Lydda</text>
+          </a>
+          <a class="city" href="#gaza" onclick="show('gaza')">
+            <polyline points="224,435 173,384 140,384"/>
+            <circle cx="224" cy="435" r="5"/>
+            <text x="134" y="391" text-anchor="end">Gaza</text>
+          </a>
+          <a class="city" href="#deir" onclick="show('deir')">
+            <polyline points="202,454 172,424 140,424"/>
+            <circle cx="202" cy="454" r="5"/>
+            <text x="134" y="431" text-anchor="end">Deir al-Balah</text>
+          </a>
+          <a class="city" href="#khan" onclick="show('khan')">
+            <polyline points="193,472 185,464 140,464"/>
+            <circle cx="193" cy="472" r="5"/>
+            <text x="134" y="471" text-anchor="end">Khan Younès</text>
+          </a>
+          <a class="city" href="#rafah" onclick="show('rafah')">
+            <polyline points="180,482 158,504 140,504"/>
+            <circle cx="180" cy="482" r="5"/>
+            <text x="134" y="511" text-anchor="end">Rafah</text>
+          </a>
+          <a class="city" href="#safed" onclick="show('safed')">
+            <polyline points="424,102 442,84 480,84"/>
+            <circle cx="424" cy="102" r="5"/>
+            <text x="486" y="91">Safed</text>
+          </a>
+          <a class="city" href="#tiberiade" onclick="show('tiberiade')">
+            <polyline points="431,141 448,124 480,124"/>
+            <circle cx="431" cy="141" r="5"/>
+            <text x="486" y="131">Tibériade</text>
+          </a>
+          <a class="city" href="#nazareth" onclick="show('nazareth')">
+            <polyline points="386,162 480,162"/>
+            <circle cx="386" cy="162" r="5"/>
+            <text x="486" y="169">Nazareth</text>
+          </a>
+          <a class="city" href="#jenine" onclick="show('jenine')">
+            <polyline points="386,217 399,204 480,204"/>
+            <circle cx="386" cy="217" r="5"/>
+            <text x="486" y="211">Jénine</text>
+          </a>
+          <a class="city" href="#naplouse" onclick="show('naplouse')">
+            <polyline points="377,271 398,250 480,250"/>
+            <circle cx="377" cy="271" r="5"/>
+            <text x="486" y="257">Naplouse</text>
+          </a>
+          <a class="city" href="#ramallah" onclick="show('ramallah')">
+            <polyline points="367,345 412,300 480,300"/>
+            <circle cx="367" cy="345" r="5"/>
+            <text x="486" y="307">Ramallah</text>
+          </a>
+          <a class="city" href="#jericho" onclick="show('jericho')">
+            <polyline points="417,354 431,340 480,340"/>
+            <circle cx="417" cy="354" r="5"/>
+            <text x="486" y="347">Jéricho</text>
+          </a>
+          <a class="city" href="#jerusalem" onclick="show('jerusalem')">
+            <polyline points="373,372 381,380 480,380"/>
+            <circle cx="373" cy="372" r="5"/>
+            <text x="486" y="387">Jérusalem</text>
+          </a>
+          <a class="city" href="#bethleem" onclick="show('bethleem')">
+            <polyline points="367,389 398,420 480,420"/>
+            <circle cx="367" cy="389" r="5"/>
+            <text x="486" y="427">Bethléem</text>
+          </a>
+          <a class="city" href="#hebron" onclick="show('hebron')">
+            <polyline points="346,429 377,460 480,460"/>
+            <circle cx="346" cy="429" r="5"/>
+            <text x="486" y="467">Hébron</text>
+          </a>
+          <a class="city" href="#beersheba" onclick="show('beersheba')">
+            <polyline points="287,492 299,504 480,504"/>
+            <circle cx="287" cy="492" r="5"/>
+            <text x="486" y="511">Beersheba</text>
+          </a>
+        </svg>
+        <figcaption>
+          Contour : la Palestine sous mandat britannique, jusqu’en 1948.
+          Pointillés : la Cisjordanie et la bande de Gaza, occupées en 1967.
+          Un clic sur la carte affiche l’histoire.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Sources</h2>
+      <ul class="list">
+        <li>Histoire : <a href="https://www.un.org/unispal/history" target="_blank">Nations unies, la question de Palestine</a> (en anglais)</li>
+        <li>Sites classés : <a href="https://whc.unesco.org/en/statesparties/ps" target="_blank">UNESCO, patrimoine mondial en Palestine</a> (en anglais)</li>
+        <li>Origine des noms : <a href="https://en.wikipedia.org/wiki/Timeline_of_the_name_Palestine" target="_blank">Wikipédia, le nom Palestine</a> et les articles de chaque ville (en anglais)</li>
+        <li>Contour de la carte : <a href="https://www.naturalearthdata.com/" target="_blank">Natural Earth</a>, données libres</li>
+      </ul>
+    </section>
+
+    <a class="next" href="index.html"><span>Retour au début</span> <strong>Accueil →</strong></a>
+  </main>
+
+  <!-- Pied de page -->
+  <footer>
+    <p>© 2026 Amir Gammar, Sfax</p>
+    <p>Mini-projet de Programmation web I, IIT, 2026–2027</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/palestine.js"></script>
+</body>
+</html>

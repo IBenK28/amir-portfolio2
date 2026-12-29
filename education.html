@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formation | Amir Gammar</title>
+  <link rel="icon" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- En-tête et menu : les mêmes sur toutes les pages, expliqués dans index.html -->
+  <header>
+    <a class="logo" href="index.html">Amir Gammar <small>Génie informatique, IIT</small></a>
+    <button class="button menu-button" onclick="toggleMenu()">Menu</button>
+
+    <nav class="menu">
+      <a href="index.html">Accueil</a>
+      <a class="active" href="education.html">Formation</a>
+      <a href="skills.html">Compétences</a>
+      <a href="experience.html">Expérience</a>
+      <a href="events.html">Événements</a>
+      <a href="courses.html">Cours et projets</a>
+      <a href="interests.html">Centres d’intérêt</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="iit-testimonial.html">Témoignage IIT</a>
+      <a href="contact.html">Contact</a>
+      <a href="palestine.html">Palestine</a>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/amir-gammar-4281093a5/" target="_blank"><img src="assets/images/icones/linkedin.svg" alt=""> LinkedIn</a>
+        <a href="https://github.com/IBenK28" target="_blank"><img src="assets/images/icones/github.svg" alt=""> GitHub</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contenu de la page -->
+  <main>
+    <section class="intro">
+      <h1>Formation</h1>
+      <p>Mon parcours en informatique, du lycée au cycle ingénieur, entre Sfax et La Manouba.</p>
+    </section>
+
+    <section class="timeline">
+      <!-- article : un contenu complet, ici un diplôme. h3 : sous-titre -->
+      <article>
+        <small>2022–2023</small>
+        <div>
+          <h3>Baccalauréat en sciences informatiques</h3>
+          <p>Lycée Majida Boulila, Sfax</p>
+        </div>
+      </article>
+      <article>
+        <small>2023–2024</small>
+        <div>
+          <h3>Licence en sciences de l’informatique, 1re année</h3>
+          <p>Institut Supérieur d’Informatique et de Multimédia de Sfax (ISIMS)</p>
+        </div>
+      </article>
+      <article>
+        <small>2024–2026</small>
+        <div>
+          <h3>Licence co-construite : Conception et Réalisation de Jeux Vidéo, 2e et 3e années</h3>
+          <p>Institut Supérieur des Arts Multimédia de La Manouba (ISAMM)</p>
+        </div>
+      </article>
+      <article class="current">
+        <small>2026–2027</small>
+        <div>
+          <h3>Cycle ingénieur en génie informatique, 1re année</h3>
+          <p>Institut International de Technologie (IIT), Sfax. Année en cours.</p>
+        </div>
+      </article>
+    </section>
+
+    <section>
+      <h2>Diplômes</h2>
+      <!-- Images provisoires, à remplacer dans assets/certificates/ -->
+      <!-- figure : image avec une légende. figcaption : la légende -->
+      <div class="columns">
+        <figure>
+          <img class="diploma" src="assets/certificates/diplome-baccalaureat.svg" alt="Diplôme du baccalauréat en sciences informatiques">
+          <figcaption>Baccalauréat en sciences informatiques, Lycée Majida Boulila</figcaption>
+        </figure>
+        <figure>
+          <img class="diploma" src="assets/certificates/diplome-licence.svg" alt="Diplôme de la licence Conception et Réalisation de Jeux Vidéo">
+          <figcaption>Licence Conception et Réalisation de Jeux Vidéo, ISAMM</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <a class="next" href="skills.html"><span>Page suivante</span> <strong>Compétences →</strong></a>
+  </main>
+
+  <!-- Pied de page -->
+  <footer>
+    <p>© 2026 Amir Gammar, Sfax</p>
+    <p>Mini-projet de Programmation web I, IIT, 2026–2027</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

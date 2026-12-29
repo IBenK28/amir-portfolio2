@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz | Amir Gammar</title>
+  <link rel="icon" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- En-tête et menu : les mêmes sur toutes les pages, expliqués dans index.html -->
+  <header>
+    <a class="logo" href="index.html">Amir Gammar <small>Génie informatique, IIT</small></a>
+    <button class="button menu-button" onclick="toggleMenu()">Menu</button>
+
+    <nav class="menu">
+      <a href="index.html">Accueil</a>
+      <a href="education.html">Formation</a>
+      <a href="skills.html">Compétences</a>
+      <a href="experience.html">Expérience</a>
+      <a href="events.html">Événements</a>
+      <a href="courses.html">Cours et projets</a>
+      <a href="interests.html">Centres d’intérêt</a>
+      <a class="active" href="quiz.html">Quiz</a>
+      <a href="iit-testimonial.html">Témoignage IIT</a>
+      <a href="contact.html">Contact</a>
+      <a href="palestine.html">Palestine</a>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/amir-gammar-4281093a5/" target="_blank"><img src="assets/images/icones/linkedin.svg" alt=""> LinkedIn</a>
+        <a href="https://github.com/IBenK28" target="_blank"><img src="assets/images/icones/github.svg" alt=""> GitHub</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contenu de la page -->
+  <main>
+    <section class="intro">
+      <h1>Quiz</h1>
+      <p>
+        12 questions sur mes sujets préférés. Une seule réponse est correcte à chaque fois.
+        Votre note et la correction s’affichent après la validation.
+      </p>
+    </section>
+
+    <!-- form : formulaire. onchange : la fonction lancée à chaque réponse cochée.
+         onsubmit : la fonction lancée par le bouton. return false : la page ne se recharge pas -->
+    <form onchange="updateProgress()" onsubmit="checkQuiz(); return false;">
+      <!-- progress : barre de progression -->
+      <div class="progress">
+        <span id="progress-text">Questions répondues : 0 sur 12</span>
+        <progress id="progress-bar" value="0" max="12"></progress>
+      </div>
+
+      <section>
+        <h2>Programmation</h2>
+
+        <!-- article : une question. h3 : sous-titre. code : morceau de code -->
+        <!-- label : une réponse, on peut cliquer sur tout le texte -->
+        <!-- input type="radio" : bouton rond. Le même name permet un seul choix par question.
+             required : question obligatoire. value : "correct" pour la bonne réponse -->
+        <article class="question">
+          <h3>1. Quel est le résultat de l’opération <code>17 % 5</code> en langage C ?</h3>
+          <label class="answer"><input type="radio" name="q1" value="wrong" required> 3</label>
+          <label class="answer"><input type="radio" name="q1" value="correct"> 2</label>
+          <label class="answer"><input type="radio" name="q1" value="wrong"> 3,4</label>
+          <label class="answer"><input type="radio" name="q1" value="wrong"> 12</label>
+        </article>
+
+        <article class="question">
+          <h3>2. Combien de fois le corps de cette boucle est-il exécuté ?</h3>
+          <code class="code">for (int i = 0; i &lt; 5; i++) { printf("%d", i); }</code>
+          <label class="answer"><input type="radio" name="q2" value="wrong" required> 4 fois</label>
+          <label class="answer"><input type="radio" name="q2" value="wrong"> 6 fois</label>
+          <label class="answer"><input type="radio" name="q2" value="correct"> 5 fois</label>
+          <label class="answer"><input type="radio" name="q2" value="wrong"> Une infinité de fois</label>
+        </article>
+
+        <article class="question">
+          <h3>3. Quelle structure de données suit le principe « dernier entré, premier sorti » (LIFO) ?</h3>
+          <label class="answer"><input type="radio" name="q3" value="correct" required> La pile</label>
+          <label class="answer"><input type="radio" name="q3" value="wrong"> La file</label>
+          <label class="answer"><input type="radio" name="q3" value="wrong"> Le tableau</label>
+          <label class="answer"><input type="radio" name="q3" value="wrong"> L’arbre binaire</label>
+        </article>
+      </section>
+
+      <section>
+        <h2>Architecture des ordinateurs</h2>
+
+        <article class="question">
+          <h3>4. Quel composant du processeur effectue les calculs arithmétiques et logiques ?</h3>
+          <label class="answer"><input type="radio" name="q4" value="wrong" required> L’unité de commande</label>
+          <label class="answer"><input type="radio" name="q4" value="wrong"> Le bus d’adresses</label>
+          <label class="answer"><input type="radio" name="q4" value="wrong"> Le registre d’instruction</label>
+          <label class="answer"><input type="radio" name="q4" value="correct"> L’unité arithmétique et logique (UAL)</label>
+        </article>
+
+        <article class="question">
+          <h3>5. Parmi ces mémoires, laquelle est la plus rapide pour le processeur ?</h3>
+          <label class="answer"><input type="radio" name="q5" value="wrong" required> La mémoire vive (RAM)</label>
+          <label class="answer"><input type="radio" name="q5" value="correct"> Les registres</label>
+          <label class="answer"><input type="radio" name="q5" value="wrong"> Le cache L1</label>
+          <label class="answer"><input type="radio" name="q5" value="wrong"> Le disque SSD</label>
+        </article>
+
+        <article class="question">
+          <h3>6. Que contient le compteur ordinal (Program Counter) ?</h3>
+          <label class="answer"><input type="radio" name="q6" value="correct" required> L’adresse de la prochaine instruction à exécuter</label>
+          <label class="answer"><input type="radio" name="q6" value="wrong"> Le nombre de programmes ouverts</label>
+          <label class="answer"><input type="radio" name="q6" value="wrong"> Le résultat du dernier calcul</label>
+          <label class="answer"><input type="radio" name="q6" value="wrong"> La fréquence du processeur</label>
+        </article>
+      </section>
+
+      <section>
+        <h2>Internet des objets</h2>
+
+        <article class="question">
+          <h3>7. Quel est le rôle d’un capteur dans un système IoT ?</h3>
+          <label class="answer"><input type="radio" name="q7" value="wrong" required> Stocker les données dans le cloud</label>
+          <label class="answer"><input type="radio" name="q7" value="wrong"> Alimenter les autres composants</label>
+          <label class="answer"><input type="radio" name="q7" value="correct"> Mesurer une grandeur physique et la convertir en signal</label>
+          <label class="answer"><input type="radio" name="q7" value="wrong"> Afficher les résultats à l’utilisateur</label>
+        </article>
+
+        <article class="question">
+          <h3>8. Quel protocole léger, fondé sur la publication et l’abonnement, est très utilisé en IoT ?</h3>
+          <label class="answer"><input type="radio" name="q8" value="wrong" required> FTP</label>
+          <label class="answer"><input type="radio" name="q8" value="wrong"> SMTP</label>
+          <label class="answer"><input type="radio" name="q8" value="wrong"> SSH</label>
+          <label class="answer"><input type="radio" name="q8" value="correct"> MQTT</label>
+        </article>
+
+        <article class="question">
+          <h3>9. Quelle technologie sans fil vise une longue portée avec une faible consommation ?</h3>
+          <label class="answer"><input type="radio" name="q9" value="wrong" required> NFC</label>
+          <label class="answer"><input type="radio" name="q9" value="correct"> LoRaWAN</label>
+          <label class="answer"><input type="radio" name="q9" value="wrong"> Bluetooth</label>
+          <label class="answer"><input type="radio" name="q9" value="wrong"> Wi-Fi</label>
+        </article>
+      </section>
+
+      <section>
+        <h2>Informatique générale</h2>
+
+        <article class="question">
+          <h3>10. Quelle est la valeur décimale du nombre binaire 1011 ?</h3>
+          <label class="answer"><input type="radio" name="q10" value="wrong" required> 9</label>
+          <label class="answer"><input type="radio" name="q10" value="wrong"> 10</label>
+          <label class="answer"><input type="radio" name="q10" value="correct"> 11</label>
+          <label class="answer"><input type="radio" name="q10" value="wrong"> 13</label>
+        </article>
+
+        <article class="question">
+          <h3>11. Quelle est la complexité, dans le pire des cas, de la recherche dichotomique dans un tableau trié de n éléments ?</h3>
+          <label class="answer"><input type="radio" name="q11" value="correct" required> O(log n)</label>
+          <label class="answer"><input type="radio" name="q11" value="wrong"> O(1)</label>
+          <label class="answer"><input type="radio" name="q11" value="wrong"> O(n)</label>
+          <label class="answer"><input type="radio" name="q11" value="wrong"> O(n²)</label>
+        </article>
+
+        <article class="question">
+          <h3>12. Quel est le rôle principal d’un système d’exploitation ?</h3>
+          <label class="answer"><input type="radio" name="q12" value="wrong" required> Traduire un programme C en langage machine</label>
+          <label class="answer"><input type="radio" name="q12" value="wrong"> Naviguer sur Internet</label>
+          <label class="answer"><input type="radio" name="q12" value="wrong"> Créer des bases de données</label>
+          <label class="answer"><input type="radio" name="q12" value="correct"> Gérer le matériel et le partager entre les programmes</label>
+        </article>
+      </section>
+
+      <button class="button orange">Valider mes réponses</button>
+    </form>
+
+    <!-- hidden : caché au début. quiz.js affiche cette partie après la validation -->
+    <section class="result" id="result" hidden>
+      <h2>Votre note</h2>
+      <p class="score" id="score"></p>
+      <p>Dans les questions, la bonne réponse est en vert et votre erreur est en rouge.</p>
+
+      <h3>Liste des réponses correctes</h3>
+      <!-- ul : liste. li : un élément de la liste. br : retour à la ligne -->
+      <ul class="correction">
+        <li><strong>Question 1 : 2</strong> <br>17 = 5 × 3 + 2. L’opérateur % donne le reste de la division entière, donc 2.</li>
+        <li><strong>Question 2 : 5 fois</strong> <br>i prend les valeurs 0, 1, 2, 3 et 4, soit 5 passages.</li>
+        <li><strong>Question 3 : La pile</strong> <br>On ajoute et on retire toujours au sommet de la pile. La file suit le principe inverse, FIFO.</li>
+        <li><strong>Question 4 : L’unité arithmétique et logique (UAL)</strong> <br>L’UAL calcule. L’unité de commande, elle, décode les instructions et pilote les autres composants.</li>
+        <li><strong>Question 5 : Les registres</strong> <br>Les registres se trouvent au cœur du processeur. Viennent ensuite le cache, la RAM, puis le SSD.</li>
+        <li><strong>Question 6 : L’adresse de la prochaine instruction à exécuter</strong> <br>Il indique au processeur où lire l’instruction suivante en mémoire.</li>
+        <li><strong>Question 7 : Mesurer une grandeur physique et la convertir en signal</strong> <br>Température, lumière, mouvement : le capteur transforme une grandeur réelle en signal exploitable.</li>
+        <li><strong>Question 8 : MQTT</strong> <br>Avec MQTT, les objets publient des messages sur un sujet et un broker les transmet aux abonnés.</li>
+        <li><strong>Question 9 : LoRaWAN</strong> <br>LoRaWAN couvre plusieurs kilomètres avec un très faible débit, ce qui convient aux capteurs sur batterie.</li>
+        <li><strong>Question 10 : 11</strong> <br>1×8 + 0×4 + 1×2 + 1×1 = 11.</li>
+        <li><strong>Question 11 : O(log n)</strong> <br>Chaque comparaison élimine la moitié des éléments restants.</li>
+        <li><strong>Question 12 : Gérer le matériel et le partager entre les programmes</strong> <br>Il répartit le processeur, la mémoire et les périphériques entre les programmes.</li>
+      </ul>
+
+      <a class="button orange" href="quiz.html">Recommencer le quiz</a>
+    </section>
+
+    <a class="next" href="iit-testimonial.html"><span>Page suivante</span> <strong>Témoignage IIT →</strong></a>
+  </main>
+
+  <!-- Pied de page -->
+  <footer>
+    <p>© 2026 Amir Gammar, Sfax</p>
+    <p>Mini-projet de Programmation web I, IIT, 2026–2027</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

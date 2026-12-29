@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Centres d’intérêt | Amir Gammar</title>
+  <link rel="icon" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- En-tête et menu : les mêmes sur toutes les pages, expliqués dans index.html -->
+  <header>
+    <a class="logo" href="index.html">Amir Gammar <small>Génie informatique, IIT</small></a>
+    <button class="button menu-button" onclick="toggleMenu()">Menu</button>
+
+    <nav class="menu">
+      <a href="index.html">Accueil</a>
+      <a href="education.html">Formation</a>
+      <a href="skills.html">Compétences</a>
+      <a href="experience.html">Expérience</a>
+      <a href="events.html">Événements</a>
+      <a href="courses.html">Cours et projets</a>
+      <a class="active" href="interests.html">Centres d’intérêt</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="iit-testimonial.html">Témoignage IIT</a>
+      <a href="contact.html">Contact</a>
+      <a href="palestine.html">Palestine</a>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/amir-gammar-4281093a5/" target="_blank"><img src="assets/images/icones/linkedin.svg" alt=""> LinkedIn</a>
+        <a href="https://github.com/IBenK28" target="_blank"><img src="assets/images/icones/github.svg" alt=""> GitHub</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contenu de la page -->
+  <main>
+    <section class="intro">
+      <h1>Centres d’intérêt</h1>
+      <p>Trois sujets reviennent dans tout ce que j’étudie : écrire du code, relier des objets et comprendre la machine.</p>
+    </section>
+
+    <section>
+      <!-- article : un contenu complet, ici un sujet -->
+      <!-- figure : image avec une légende. figcaption : la légende -->
+      <article class="topic split">
+        <div>
+          <h2>Programmation</h2>
+          <p>
+            J’aime le moment où une idée devient un programme qui tourne.
+            Un bug n’est pas un échec : c’est une information sur ce que je n’avais pas encore compris.
+          </p>
+        </div>
+        <figure>
+          <img src="assets/images/schema-programmation.png" alt="Cycle : écrire, tester, corriger, puis recommencer">
+          <figcaption>La boucle de travail de tout programme.</figcaption>
+        </figure>
+      </article>
+
+      <article class="topic split">
+        <div>
+          <h2>Internet des objets</h2>
+          <p>
+            L’IoT réunit trois domaines : l’électronique, les réseaux et le code.
+            Un capteur mesure le monde réel, un programme décide quoi en faire.
+          </p>
+        </div>
+        <figure>
+          <img src="assets/images/schema-iot.png" alt="Le capteur envoie ses mesures à une passerelle, puis au serveur">
+          <figcaption>Le trajet d’une mesure, de l’objet jusqu’au serveur.</figcaption>
+        </figure>
+      </article>
+
+      <article class="topic split">
+        <div>
+          <h2>Architecture des ordinateurs</h2>
+          <p>
+            Derrière chaque ligne de code, il y a un processeur qui lit, décode et exécute.
+            Comprendre cette mécanique change la façon d’écrire un programme.
+          </p>
+        </div>
+        <figure>
+          <img src="assets/images/schema-processeur.png" alt="Le processeur, la mémoire et les entrées-sorties communiquent par un bus">
+          <figcaption>Le modèle de Von Neumann, à la base de la plupart des ordinateurs.</figcaption>
+        </figure>
+      </article>
+
+      <article class="topic split">
+        <div>
+          <h2>Sim racing, mon sport préféré</h2>
+          <p>
+            Pour moi, la course sur simulateur est un art. Les yeux lisent la piste, les mains tiennent
+            la trajectoire et les pieds dosent le frein et l’accélérateur, tout cela au même instant.
+          </p>
+          <p>
+            Pour être rapide, il faut aussi comprendre la physique, comme l’adhérence des pneus
+            ou le transfert de masse au freinage, et bien connaître sa voiture.
+            J’y trouve de l’adrénaline et beaucoup de bonheur.
+          </p>
+        </div>
+        <figure>
+          <img src="assets/images/schema-virage.png" alt="Trajectoire dans un virage : freinage, point de corde, puis accélération">
+          <figcaption>La trajectoire dans un virage : freiner, toucher le point de corde, accélérer.</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <section>
+      <h2>Qualités et curiosité</h2>
+      <!-- h3 : sous-titre -->
+      <div class="columns">
+        <article>
+          <h3>Calme sous pression</h3>
+          <p>
+            Je garde mon calme quand la pression monte. C’est utile dans un environnement rapide,
+            comme celui que j’ai connu à l’<a href="experience.html">Office des Céréales</a>.
+          </p>
+        </article>
+        <article>
+          <h3>Technologie et ingénierie</h3>
+          <p>
+            Devant un appareil, je me demande comment il est construit
+            et pourquoi ses concepteurs ont fait ces choix.
+          </p>
+        </article>
+        <article>
+          <h3>Trois langues</h3>
+          <p>
+            Je communique en arabe, en français et en anglais, ce qui aide à lire la documentation
+            et à travailler en équipe.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Autres loisirs</h2>
+      <div class="columns">
+        <article>
+          <h3>Jeux vidéo</h3>
+          <p>
+            J’y joue et j’en crée. Pendant ma licence, j’ai réalisé
+            un <a href="courses.html">jeu d’aventure et de survie</a> sous Unity 6.
+          </p>
+        </article>
+        <article>
+          <h3>Camping</h3>
+          <p>Quelques jours dehors, loin des écrans, pour profiter de la nature.</p>
+        </article>
+      </div>
+    </section>
+
+    <a class="next" href="quiz.html"><span>Page suivante</span> <strong>Quiz →</strong></a>
+  </main>
+
+  <!-- Pied de page -->
+  <footer>
+    <p>© 2026 Amir Gammar, Sfax</p>
+    <p>Mini-projet de Programmation web I, IIT, 2026–2027</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

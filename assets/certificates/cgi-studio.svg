@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <!-- Image provisoire : à remplacer par le document scanné ou photographié -->
+  <rect width="640" height="400" fill="#191b1c"/>
+  <g transform="translate(0 0)" fill="none" stroke="#3d4243" stroke-width="2">
+    <rect x="160" y="60" width="320" height="226"/>
+    <rect x="170" y="70" width="300" height="206"/>
+    <path d="M250 112h140M220 146h200M240 168h160M205 238h84"/>
+    <circle cx="418" cy="230" r="20" stroke="#dc9062"/>
+    <path d="M408 247l-6 24 16-9 16 9-6-24" stroke="#dc9062"/>
+  </g>
+  <text x="320" y="334" fill="#aaafb0" font-family="system-ui, sans-serif" font-size="20" text-anchor="middle">Image du certificat à ajouter</text>
+</svg>

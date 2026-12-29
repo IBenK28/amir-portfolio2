@@ -1,0 +1,614 @@
+/* ============================================================
+   Style du portfolio d'Amir Gammar, commun aux 11 pages
+
+   1. Police et couleurs
+   2. Balises
+   3. En-tête et menu
+   4. Éléments utilisés sur plusieurs pages
+   5. Éléments utilisés sur une seule page
+   6. Tablette et téléphone
+   ============================================================ */
+
+
+/* ===== 1. Police et couleurs ===== */
+
+/* La police est dans le dossier assets/fonts */
+@font-face {
+  font-family: "Mona Sans";
+  src: url("../assets/fonts/mona-sans.woff2");
+  font-weight: 200 900;
+  font-stretch: 75% 125%;
+}
+
+/* Les couleurs se changent ici, une seule fois pour tout le site */
+:root {
+  --color-bg: #151617;
+  --color-surface: #1c1e1f;
+  --color-surface-hover: #242728;
+  --color-line: #323637;
+  --color-text: #f1f0ee;
+  --color-muted: #aaafb0;
+  --color-accent: #dc9062;
+  --color-accent-light: #eeb08a;
+  --color-success: #93c49e;
+  --color-error: #ee8d84;
+}
+
+
+/* ===== 2. Balises ===== */
+
+/* Enlève les marges ajoutées par le navigateur */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Thème sombre et défilement doux */
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+  scroll-padding-top: 11rem;
+}
+
+/* La marge à gauche laisse la place au menu */
+body {
+  margin-left: 15.5rem;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Mona Sans", sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+/* Contenu et pied de page : même largeur, centrés */
+main, footer {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 5rem 4rem;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-top: 0;
+}
+
+/* La page apparaît doucement */
+main { animation: appear 0.5s; }
+
+@keyframes appear {
+  from { opacity: 0; }
+}
+
+section { margin-bottom: 5rem; }
+
+h1, h2, h3 {
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  font-stretch: 115%;
+  line-height: 1.2;
+}
+
+h1 { font-size: 3.5rem; }
+h2 { font-size: 1.75rem; }
+
+h3 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+/* Un titre placé après un texte ou une liste */
+p + h2, p + h3, ul + h3 { margin-top: 2rem; }
+
+/* Une ligne de texte ne dépasse pas 65 caractères */
+p {
+  max-width: 65ch;
+  margin-bottom: 1rem;
+}
+
+strong { font-weight: 600; }
+
+a { color: var(--color-accent-light); }
+a:hover { color: var(--color-text); }
+
+/* Les couleurs changent en douceur au survol */
+a, button, .card, .answer { transition: 0.2s; }
+
+ul { list-style: none; }
+
+/* Une image ne dépasse jamais son cadre */
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Petit texte gris */
+small, figcaption, th, footer {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+
+/* ===== 3. En-tête et menu ===== */
+
+/* L'en-tête est une barre à gauche, fixe quand la page défile */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 15.5rem;
+  height: 100vh;
+  padding: 2rem 0.75rem;
+  overflow-y: auto;
+  border-right: 1px solid var(--color-line);
+  background-color: var(--color-bg);
+}
+
+.logo, .menu a {
+  display: block;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.logo {
+  margin-bottom: 1.5rem;
+  color: var(--color-text);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.logo small {
+  display: block;
+  font-weight: 400;
+}
+
+/* Lien survolé et lien de la page ouverte */
+.menu a:hover, .menu .active {
+  background-color: var(--color-surface-hover);
+  color: var(--color-accent-light);
+}
+
+/* Liens LinkedIn et GitHub */
+.social a { text-decoration: none; }
+
+.social img {
+  display: inline;
+  width: 18px;
+  margin-right: 0.3rem;
+  vertical-align: -3px;
+}
+
+.menu .social { margin-top: 1.5rem; }
+
+
+/* ===== 4. Éléments utilisés sur plusieurs pages ===== */
+
+/* Texte gris */
+.menu a, .social a, .intro p, h2 + p, .timeline p, .card p, .topic p,
+.columns p, .next span, .layers {
+  color: var(--color-muted);
+}
+
+/* Texte orange clair */
+.subtitle, .current small, .dates strong, .arabic, .score, blockquote {
+  color: var(--color-accent-light);
+}
+
+/* Grand texte */
+.intro p, .subtitle { font-size: 1.25rem; }
+
+/* Cadre : bordure, coins arrondis et fond un peu plus clair */
+.box, .card, .question, .button, .tags li, .map a, .layers li, .diploma,
+.contact-form input, .contact-form textarea {
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  background-color: var(--color-surface);
+}
+
+.box, .question, .card-text { padding: 1.5rem; }
+
+/* Lignes séparées par un trait */
+.skill, .topic, .correction li, .dates li {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--color-line);
+}
+
+/* Le texte à gauche, une colonne étroite à droite */
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 18rem;
+  align-items: start;
+  gap: 2.5rem 4rem;
+}
+
+/* Deux colonnes égales */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem 4rem;
+}
+
+/* Colonnes d'au moins 15rem : leur nombre dépend de la place */
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 2rem;
+}
+
+/* Éléments côte à côte, qui passent à la ligne si besoin */
+.buttons, .social, .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* Boutons */
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.35rem;
+  color: var(--color-text);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover, .map a:hover { border-color: var(--color-accent); }
+
+/* Le bouton « Menu » sert seulement sur les petits écrans */
+.menu-button { display: none; }
+
+/* Bouton ou case orange, avec un texte foncé */
+.orange, .orange:hover, .map .orange {
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+}
+
+/* Cartes : une image, puis un texte */
+.card { overflow: hidden; }
+.card:hover { background-color: var(--color-surface-hover); }
+.card img { width: 100%; }
+
+/* Étiquettes, par exemple les langages */
+.tags li { padding: 0.2rem 0.7rem; }
+
+/* Liste avec des points */
+.list {
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+
+/* Un sujet : le texte à gauche, le schéma à droite */
+.topic {
+  align-items: center;
+  padding: 2.5rem 0;
+}
+
+figure img { width: 100%; }
+figcaption { margin-top: 0.75rem; }
+
+/* Lien « Page suivante » */
+.next {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--color-line);
+  border-bottom: 1px solid var(--color-line);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+
+/* ===== 5. Éléments utilisés sur une seule page ===== */
+
+/* --- Accueil --- */
+
+.hero { align-items: center; }
+
+.hero h1 {
+  font-size: 5.5rem;
+  line-height: 1;
+}
+
+.hero .buttons { margin: 2rem 0; }
+
+.photo {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* Plan du site : trois colonnes. Une case .wide prend deux colonnes */
+.map {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.map a {
+  min-height: 8rem;
+  padding: 1rem;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.map strong { display: block; }
+.map .orange small { color: var(--color-bg); }
+.wide { grid-column: span 2; }
+
+/* --- Formation --- */
+
+/* Un diplôme : les années à gauche, le texte à droite */
+.timeline article {
+  display: grid;
+  grid-template-columns: 7rem 1fr;
+}
+
+.timeline div {
+  position: relative;
+  padding: 0 0 2.5rem 2rem;
+  border-left: 1px solid var(--color-line);
+}
+
+/* Point rond posé sur la ligne */
+.timeline div::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: -6px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background-color: var(--color-muted);
+}
+
+.current div::before { background-color: var(--color-accent); }
+
+/* --- Compétences --- */
+
+/* Le nom à gauche, la liste à droite */
+.skill, .layers li {
+  display: grid;
+  grid-template-columns: 15rem 1fr;
+  align-items: start;
+  gap: 0.5rem 2.5rem;
+}
+
+.skill h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.layers li {
+  margin: 0.5rem 0;
+  padding: 0.75rem 1.25rem;
+}
+
+.layers strong { color: var(--color-text); }
+.layers .dashed { border: 1px dashed var(--color-accent); }
+
+/* --- Cours et projets --- */
+
+.card.split {
+  gap: 0;
+  margin-bottom: 1.5rem;
+}
+
+/* L'image remplit sa colonne sans être déformée */
+.card.split img {
+  height: 100%;
+  object-fit: cover;
+  object-position: left;
+}
+
+.split .tags { margin-bottom: 1.5rem; }
+
+/* Tableaux des matières */
+table {
+  width: 100%;
+  margin-bottom: 2.5rem;
+  border-collapse: collapse;
+}
+
+caption {
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+th, td {
+  width: 50%;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--color-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+/* La première case de chaque ligne : le nom du module */
+td:first-child { font-weight: 600; }
+
+/* --- Quiz --- */
+
+/* Barre de progression : elle reste en haut de l'écran */
+.progress {
+  position: sticky;
+  top: 0;
+  margin-bottom: 2.5rem;
+  padding: 1rem 0;
+  background-color: var(--color-bg);
+}
+
+progress { width: 100%; }
+
+progress, .answer input { accent-color: var(--color-accent); }
+
+.question { margin-bottom: 1.5rem; }
+.question h3 { font-size: 1rem; }
+
+/* Code affiché dans une question */
+code { font-family: Consolas, monospace; }
+
+.code {
+  display: block;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  overflow-x: auto;
+  background-color: var(--color-bg);
+}
+
+/* Une réponse : le bouton rond, puis le texte */
+.answer {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.answer:hover { background-color: var(--color-surface-hover); }
+
+/* Bonne réponse en vert, erreur en rouge. quiz.js ajoute ces classes */
+.correct, .success { border-color: var(--color-success); }
+.wrong, .error { border-color: var(--color-error); }
+
+.correct::after {
+  content: "Bonne réponse";
+  margin-left: auto;
+  color: var(--color-success);
+}
+
+.wrong::after {
+  content: "Votre réponse, incorrecte";
+  margin-left: auto;
+  color: var(--color-error);
+}
+
+/* Le résultat, sous le bouton de validation */
+.result { margin-top: 5rem; }
+
+.score {
+  font-size: 5rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.correction { margin-bottom: 2rem; }
+
+/* --- Témoignage --- */
+
+blockquote {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+/* --- Contact --- */
+
+.contact-form label { font-weight: 600; }
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  margin-bottom: 1.5rem;
+  padding: 0.75rem;
+  color: var(--color-text);
+  font: inherit;
+}
+
+.contact-form .box { margin-top: 1.5rem; }
+
+/* --- Palestine --- */
+
+/* fill : couleur du fond. stroke : couleur du trait */
+.land {
+  fill: var(--color-surface-hover);
+  stroke: var(--color-muted);
+}
+
+.land:hover { stroke: var(--color-accent); }
+
+.lake, .border {
+  fill: var(--color-bg);
+  stroke: var(--color-muted);
+}
+
+/* Frontière en pointillés. La souris l'ignore et touche la carte */
+.border {
+  fill: none;
+  stroke-dasharray: 3 4;
+}
+
+/* Une ville : un trait, un point et un nom */
+.city polyline {
+  fill: none;
+  stroke: var(--color-muted);
+}
+
+.city circle { fill: var(--color-accent); }
+
+.city text {
+  fill: var(--color-text);
+  font-size: 21px;
+}
+
+/* Ville survolée */
+.city:hover text { fill: var(--color-accent); }
+.city:hover polyline { stroke: var(--color-accent); }
+
+/* Histoire : la date, puis le texte */
+.dates li {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+}
+
+/* Nom de la ville en arabe */
+.arabic { font-size: 1.75rem; }
+
+
+/* ===== 6. Tablette et téléphone ===== */
+
+/* Écran de moins de 1200 pixels : le menu passe en haut */
+@media (max-width: 1200px) {
+  body { margin-left: 0; }
+
+  header {
+    position: sticky;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: auto;
+    height: auto;
+    max-height: 100vh;
+    padding: 0.75rem;
+  }
+
+  .logo { margin: 0; }
+  .logo small { display: none; }
+  .menu-button { display: block; }
+
+  /* Le menu est caché, puis main.js ajoute la classe open */
+  .menu {
+    display: none;
+    width: 100%;
+  }
+
+  .menu.open { display: block; }
+
+  .progress { top: 4.5rem; }
+  .hero h1 { font-size: 3.5rem; }
+  .palestine { grid-template-columns: 1fr; }
+  .palestine figure { max-width: 36rem; }
+}
+
+/* Écran de moins de 750 pixels : une seule colonne */
+@media (max-width: 750px) {
+  main, footer { padding: 2.5rem 1.25rem; }
+  h1 { font-size: 2.25rem; }
+
+  .two-columns, .split, .skill, .layers li { grid-template-columns: 1fr; }
+
+  .map { grid-template-columns: 1fr 1fr; }
+  .wide { grid-column: auto; }
+}

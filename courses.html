@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cours et projets | Amir Gammar</title>
+  <link rel="icon" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- En-tête et menu : les mêmes sur toutes les pages, expliqués dans index.html -->
+  <header>
+    <a class="logo" href="index.html">Amir Gammar <small>Génie informatique, IIT</small></a>
+    <button class="button menu-button" onclick="toggleMenu()">Menu</button>
+
+    <nav class="menu">
+      <a href="index.html">Accueil</a>
+      <a href="education.html">Formation</a>
+      <a href="skills.html">Compétences</a>
+      <a href="experience.html">Expérience</a>
+      <a href="events.html">Événements</a>
+      <a class="active" href="courses.html">Cours et projets</a>
+      <a href="interests.html">Centres d’intérêt</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="iit-testimonial.html">Témoignage IIT</a>
+      <a href="contact.html">Contact</a>
+      <a href="palestine.html">Palestine</a>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/amir-gammar-4281093a5/" target="_blank"><img src="assets/images/icones/linkedin.svg" alt=""> LinkedIn</a>
+        <a href="https://github.com/IBenK28" target="_blank"><img src="assets/images/icones/github.svg" alt=""> GitHub</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contenu de la page -->
+  <main>
+    <section class="intro">
+      <h1>Cours et projets</h1>
+      <p>Mes projets, mes travaux pratiques et les matières de ma 1re année du cycle ingénieur.</p>
+    </section>
+
+    <section>
+      <h2>Projets</h2>
+
+      <!-- article : un contenu complet, ici un projet. h3 : sous-titre -->
+      <!-- ul : liste. li : un élément de la liste -->
+      <article class="card split">
+        <img src="assets/images/jeu-carte.svg" alt="Illustration : une carte générée, avec des nœuds reliés par un graphe">
+        <div class="card-text">
+          <h3>Jeu vidéo d’aventure et de survie</h3>
+          <p>
+            Un jeu réalisé sous Unity 6 pendant ma licence en jeux vidéo. Il est conçu pour protéger les jeunes
+            de l’immigration clandestine et du passage illégal des frontières.
+          </p>
+          <p>
+            La carte est générée à partir d’une graine (seed), avec des nœuds et des graphes.
+            Le code C# est optimisé, et les textures et les animations sont faites à la main.
+          </p>
+          <ul class="tags">
+            <li>Unity 6</li>
+            <li>C#</li>
+            <li>Génération procédurale</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card split">
+        <img src="assets/images/captures/accueil.png" alt="Page d’accueil du site personnel d’Amir Gammar">
+        <div class="card-text">
+          <h3>Site web personnel</h3>
+          <p>
+            Le site que vous consultez, réalisé pour la matière Programmation web I.
+            Il réunit onze pages liées entre elles, un quiz corrigé en JavaScript
+            et un formulaire de contact avec validation.
+          </p>
+          <ul class="tags">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+          </ul>
+          <p><a href="quiz.html">Essayer le quiz</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section>
+      <h2>Travaux pratiques</h2>
+
+      <article class="topic split">
+        <div>
+          <h3>Serre intelligente à climat contrôlé</h3>
+          <p>
+            Une serre de 60 × 60 cm, conçue uniquement pour cultiver des pitayas (fruits du dragon).
+            Une carte ESP32 lit les capteurs : lumière, humidité, pH et humidité du sol, entre autres.
+          </p>
+          <p>
+            Le projet est encore en construction. La serre sera reliée à une application mobile,
+            et une IA s’occupera de la détection automatique.
+          </p>
+          <ul class="tags">
+            <li>ESP32</li>
+            <li>Capteurs</li>
+            <li>Application mobile</li>
+            <li>IA</li>
+          </ul>
+        </div>
+        <!-- figure : image avec une légende. figcaption : la légende -->
+        <figure>
+          <img src="assets/images/schema-serre.png" alt="Quatre capteurs envoient leurs mesures à la carte ESP32, puis à l’application mobile">
+          <figcaption>Le trajet prévu des mesures, du capteur à l’application.</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <section>
+      <h2>Matières de la 1re année</h2>
+
+      <!-- table : tableau. caption : son titre. br : retour à la ligne -->
+      <!-- tr : une ligne. th : une case de titre. td : une case normale -->
+      <table>
+        <caption>Semestre 1</caption>
+        <tr>
+          <th>Module</th>
+          <th>Matières</th>
+        </tr>
+        <tr>
+          <td>Mathématiques fondamentales</td>
+          <td>Mathématiques pour l’ingénieur<br>
+            Probabilités et statistiques</td>
+        </tr>
+        <tr>
+          <td>Concepts de base des systèmes</td>
+          <td>Système d’exploitation<br>
+            Transmission de données</td>
+        </tr>
+        <tr>
+          <td>Informatique fondamentale 1</td>
+          <td>Algorithmique et programmation procédurale en langage C<br>
+            Programmation Python<br>
+            Programmation web I<br>
+            Bases de données</td>
+        </tr>
+        <tr>
+          <td>Architecture système</td>
+          <td>Architecture des ordinateurs<br>
+            Systèmes logiques</td>
+        </tr>
+        <tr>
+          <td>Préparation à la carrière professionnelle 1</td>
+          <td>Préparation à la certification DELF I<br>
+            CE et management des entreprises<br>
+            Comptabilité pour l’ingénieur<br>
+            Méthodologie de recherche</td>
+        </tr>
+      </table>
+
+      <table>
+        <caption>Semestre 2</caption>
+        <tr>
+          <th>Module</th>
+          <th>Matières</th>
+        </tr>
+        <tr>
+          <td>Mathématiques appliquées</td>
+          <td>Analyse numérique<br>
+            Recherche opérationnelle et aide à la décision<br>
+            Algorithmique II et complexité des algorithmes</td>
+        </tr>
+        <tr>
+          <td>IA et multimédia</td>
+          <td>Intelligence artificielle<br>
+            Techniques multimédia<br>
+            Programmation web II</td>
+        </tr>
+        <tr>
+          <td>Informatique fondamentale 2</td>
+          <td>Programmation orientée objet<br>
+            Méthodologie d’analyse et de conception des logiciels<br>
+            Théorie des langages et compilation</td>
+        </tr>
+        <tr>
+          <td>Administration des systèmes et réseaux 1</td>
+          <td>Architecture et protocoles réseaux (CCNA1)<br>
+            Administration des systèmes et réseaux sous Windows<br>
+            Administration des systèmes et réseaux sous Linux (LPI 101)</td>
+        </tr>
+        <tr>
+          <td>Préparation à la carrière professionnelle 2</td>
+          <td>Préparation à la certification DELF II<br>
+            Projet personnel et environnement juridique</td>
+        </tr>
+      </table>
+    </section>
+
+    <a class="next" href="interests.html"><span>Page suivante</span> <strong>Centres d’intérêt →</strong></a>
+  </main>
+
+  <!-- Pied de page -->
+  <footer>
+    <p>© 2026 Amir Gammar, Sfax</p>
+    <p>Mini-projet de Programmation web I, IIT, 2026–2027</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

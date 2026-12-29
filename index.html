@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- html : toute la page. lang="fr" : la page est en français -->
+<html lang="fr">
+<!-- head : informations pour le navigateur -->
+<head>
+  <!-- meta : les accents, puis la largeur du téléphone -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- title : nom affiché dans l’onglet -->
+  <title>Amir Gammar | Étudiant ingénieur en génie informatique</title>
+  <!-- link : relie la page à l’icône et au fichier CSS -->
+  <link rel="icon" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- body : tout ce qui est visible -->
+<body>
+  <!-- header : en-tête, le même sur toutes les pages -->
+  <header>
+    <!-- a : lien. small : petit texte -->
+    <a class="logo" href="index.html">Amir Gammar <small>Génie informatique, IIT</small></a>
+    <!-- button : bouton visible sur téléphone. onclick : la fonction lancée par le clic -->
+    <button class="button menu-button" onclick="toggleMenu()">Menu</button>
+
+    <!-- nav : menu de navigation. class="active" : la page ouverte -->
+    <nav class="menu">
+      <a class="active" href="index.html">Accueil</a>
+      <a href="education.html">Formation</a>
+      <a href="skills.html">Compétences</a>
+      <a href="experience.html">Expérience</a>
+      <a href="events.html">Événements</a>
+      <a href="courses.html">Cours et projets</a>
+      <a href="interests.html">Centres d’intérêt</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="iit-testimonial.html">Témoignage IIT</a>
+      <a href="contact.html">Contact</a>
+      <a href="palestine.html">Palestine</a>
+      <!-- div : bloc qui regroupe des éléments. img : image -->
+      <div class="social">
+        <a href="https://www.linkedin.com/in/amir-gammar-4281093a5/" target="_blank"><img src="assets/images/icones/linkedin.svg" alt=""> LinkedIn</a>
+        <a href="https://github.com/IBenK28" target="_blank"><img src="assets/images/icones/github.svg" alt=""> GitHub</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- main : contenu principal de la page -->
+  <main>
+    <!-- section : une partie de la page -->
+    <section class="hero two-columns">
+      <div>
+        <!-- h1 : titre principal. p : paragraphe -->
+        <h1>Amir Gammar</h1>
+        <p class="subtitle">Étudiant ingénieur en génie informatique</p>
+        <p>
+          Je suis en 1re année du cycle ingénieur à l’Institut International de Technologie (IIT), à Sfax.
+          Je m’intéresse à la programmation, à l’Internet des objets et à l’architecture des ordinateurs,
+          et je souhaite approfondir ces sujets à travers des projets techniques.
+        </p>
+        <!-- download : télécharge le fichier au lieu de l’ouvrir -->
+        <div class="buttons">
+          <a class="button orange" href="assets/cv/Amir_Gammar_CV.pdf" download>Télécharger mon CV</a>
+          <a class="button" href="contact.html">Me contacter</a>
+        </div>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/amir-gammar-4281093a5/" target="_blank"><img src="assets/images/icones/linkedin.svg" alt=""> LinkedIn</a>
+          <a href="https://github.com/IBenK28" target="_blank"><img src="assets/images/icones/github.svg" alt=""> GitHub</a>
+        </div>
+      </div>
+
+      <!-- alt : texte affiché si l’image ne se charge pas -->
+      <img class="photo" src="assets/images/portrait.png" alt="Portrait d’Amir Gammar">
+    </section>
+
+    <section>
+      <!-- h2 : titre d’une partie -->
+      <h2>Plan du site</h2>
+      <p>Les dix autres pages du site.</p>
+
+      <!-- strong : texte important -->
+      <nav class="map">
+        <a class="wide" href="skills.html"><strong>Compétences</strong> <small>Langages, technologies web, bases de données et outils</small></a>
+        <a href="education.html"><strong>Formation</strong> <small>Du baccalauréat au cycle ingénieur</small></a>
+        <a class="wide" href="courses.html"><strong>Cours et projets</strong> <small>Matières, travaux pratiques et réalisations</small></a>
+        <a class="orange" href="quiz.html"><strong>Quiz</strong> <small>12 questions, corrigées tout de suite</small></a>
+        <a href="experience.html"><strong>Expérience</strong> <small>Office des Céréales, 2022</small></a>
+        <a href="events.html"><strong>Événements</strong> <small>NMTC V4 et CGI Studio</small></a>
+        <a href="interests.html"><strong>Centres d’intérêt</strong> <small>Ce qui me motive</small></a>
+        <a href="iit-testimonial.html"><strong>Témoignage IIT</strong></a>
+        <a href="contact.html"><strong>Contact</strong> <small>Pour m’écrire</small></a>
+        <a href="palestine.html"><strong>Palestine</strong> <small>Son histoire et ses villes</small></a>
+      </nav>
+    </section>
+
+    <!-- span : petit morceau de texte -->
+    <a class="next" href="education.html"><span>Page suivante</span> <strong>Formation →</strong></a>
+  </main>
+
+  <!-- footer : pied de page -->
+  <footer>
+    <p>© 2026 Amir Gammar, Sfax</p>
+    <p>Mini-projet de Programmation web I, IIT, 2026–2027</p>
+  </footer>
+
+  <!-- script : charge le JavaScript, à la fin pour que la page soit déjà lue -->
+  <script src="js/main.js"></script>
+</body>
+</html>
